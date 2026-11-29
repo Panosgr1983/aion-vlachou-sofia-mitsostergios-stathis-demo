@@ -1,0 +1,72 @@
+{
+ "slug": "vlachou-sofia-mitsostergios-stathis",
+ "archetype": "studio",
+ "signature": "sig-diag-825a14",
+ "motif": "diag",
+ "palette": {
+  "ink": "#101a12",
+  "paper": "#f9fbf8",
+  "accentSource": "#166534",
+  "accentOnLight": "#166534",
+  "accentOnDark": "#568f6b"
+ },
+ "contrast": [
+  {
+   "pair": "ink/paper",
+   "ratio": 17.13,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "paper/ink",
+   "ratio": 17.13,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "accentOnLight/paper",
+   "ratio": 6.85,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "paper/accentOnLight",
+   "ratio": 6.85,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "ink/soft",
+   "ratio": 15.56,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "accentOnDark/ink",
+   "ratio": 4.7,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "body66/paper",
+   "ratio": 5.68,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "body62/ink",
+   "ratio": 7.99,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "body76/paper",
+   "ratio": 8.01,
+   "min": 4.5,
+   "pass": true
+  }
+ ],
+ "contrastPass": true,
+ "builtAt": "2026-11-19T21:14:14.219Z",
+ "bytes": 29714
+}
